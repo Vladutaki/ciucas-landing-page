@@ -1,0 +1,201 @@
+@media (max-width: 390px) {
+    body {
+        background-size: 100%;
+        background-image: url('/images/bg-phone2.png');
+    }
+    header{
+        height: 3vh;
+    }
+    .container1{
+        margin-top: 25vh;
+    }
+    .container1 p{
+        font-size: 3vw;
+    }
+    #buton1 {
+        width: 100px;
+        height: 25px;
+        font-size: 10px;
+    }
+    #buton2 {
+        width: 150px;
+        height: 25px;
+        font-size: 10px;
+        line-height: 10px;
+    }
+    #buton3 {
+        width: 100px;
+        height: 25px;
+        font-size: 10px;
+        border: white 2px solid;
+        margin-top: 40vh;
+    }
+    .container2 {
+        flex-direction: column;
+    }
+    .container-text {
+        width: 90vw;
+        margin-top: 1vh;
+    }
+    .container-text-mare {
+        width: 90vw;
+        gap: 2vw;
+    }
+    .text-yellow-0{
+        font-size: 36px;
+    }
+    .text-yellow-1 {
+        font-size: 18px;
+    }
+    .text-white-1 {
+        font-size: 18px;
+    }
+    .fragment-mare-1 {
+        width: 80vw;
+    }
+    .text-white-2 {
+        font-size: 20px;
+    }
+    .text-yellow-2 {
+        font-size: 20px;
+    }
+    .text-white-3 {
+        font-size: 14px;
+    }
+    .text-yellow-3 {
+        font-size: 14px;
+    }
+    .text-yellow-4 {
+        font-size: 8px;
+    }
+    .text-white-4 {
+        font-size: 8px;
+    }
+    .formular {
+        width: 306px;
+        height: 456px;
+    }
+    .formular2 {
+        width: 306px;
+        height: 456px;
+    }
+    .text-input {
+        margin-top: 30px;
+        margin-left: 15px;
+    }
+    #text-formular {
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 16.7px;
+        text-align: center;
+        width: 268px;
+        height: 51px;
+    }
+    #text-formular2 {
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 16.7px;
+        text-align: center;
+        width: 268px;
+        height: 51px;
+        left: 7%;
+        top: 20%;
+        margin-bottom: 5px;
+    }
+    #buton7{
+        left: 18vw;
+        top: 120px;
+        width: 161.91px;
+        height: 34px;
+        border-radius: 12px;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 19.09px;
+        text-align: center;
+    }
+    #beri{
+        width: 40vw;
+        top: 60px;
+        left: 20vw;
+        
+    }
+    .formular input {
+        width: 258px;
+        height: 33px;
+        border-radius: 3px;
+        opacity: 0px;
+        font-size: 8px;
+        font-weight: 500;
+        line-height: 9.38px;
+        gap: 0px;
+    }
+    .imagine-input {
+        left: 250px;
+        width: 15px;
+        top: 7px;
+    }
+    #campuri{
+        width: 75vw;
+    }
+    #checkbox{
+        width: 10px;
+    }
+    #regulament {
+        left: 35px;
+        bottom: 25px;
+    }
+    #buton4{
+        width: 153px;
+        height: 31px;
+        border-radius: 12px;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 19.09px;
+        bottom: 25px;
+        left: 70px;
+    }
+    .container3{
+        flex-direction: column;
+        margin-left: 20vw;
+        justify-content: space-between;
+        height: 15vh;
+    }
+    #buton5 {
+        width: 203px;
+        height: 48.41px;
+        border-radius: 15px;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 19.09px;
+    }
+    #buton6{
+        width: 203px;
+        height: 48.41px;
+        border-radius: 15px;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 19.09px;
+    }
+    #tabel{
+        width: 90vw;
+        height: 40vh;
+    }
+    .text-tabel{
+        font-size: 14px;
+        width: 80vw;
+        height: 5vh;
+        top: 50px;
+        margin-left: 10vw; 
+    }
+    #pancarda{
+        width: 70vw;
+        height: 20vh;
+        left: 15vw;
+        padding-bottom: 10vh;
+    }
+    .bere-img{
+        width: 100px;
+        height: auto;
+        margin-left: 37vw;
+    }
+}
